@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Go build artifacts
+savings-tracker
+*.exe
+*.dll
+*.so
+*.test
+coverage.out
+bin/
+build/
+dist/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Node (none currently, but safe)
+node_modules/
